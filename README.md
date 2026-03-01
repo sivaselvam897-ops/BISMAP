@@ -1,20 +1,11 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+## Why AMD?
 
-# Run and deploy your AI Studio app
+BISMAP is designed as a compute- and data-intensive Geo-AI platform that can scale using AMD’s high-performance CPUs and GPUs for large-scale geospatial analytics, digital twin simulations, and AI-driven decision systems.
 
-This contains everything you need to run your app locally.
+In production, BISMAP leverages parallel computation for:
+- Demand–supply simulations across thousands of locations
+- Scenario-based business forecasting
+- Large-scale geospatial heatmap generation
+- AI-powered recommendation engines
 
-View your app in AI Studio: https://ai.studio/apps/3f930f77-1cbd-49fb-9b9e-ff7c431fbca1
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+This makes BISMAP a natural fit for AMD-powered infrastructure in smart cities, retail analytics, and MSME enablement.
