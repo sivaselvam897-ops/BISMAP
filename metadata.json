@@ -1,0 +1,5 @@
+{
+  "name": "AMD-BISMAP",
+  "description": "Geo-AI Digital Twin platform for business location intelligence and market opportunity analysis.",
+  "requestFramePermissions": ["geolocation"]
+}
